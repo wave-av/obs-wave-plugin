@@ -80,17 +80,15 @@ and [`SECRETS.md`](./SECRETS.md).
 | Wave | Surface | Status |
 |---|---|---|
 | **W1** | Skeleton + module entry + properties UI + foundation chassis | this PR |
-| W2 | Real SRT push + gateway JWT bearer + protobuf metadata | task [#163][t163] |
-| W3 | AV2 codec support + auto-bitrate from gateway hints | tracked under [`wave-on-prem-layer`][on-prem] |
+| W2 | Real SRT push + gateway JWT bearer + protobuf metadata | planned |
+| W3 | AV2 codec support + auto-bitrate from gateway hints | planned |
 
 ## Related
 
 - [`wave-desktop`](https://github.com/wave-av/wave-desktop) — Operator
   Console (sibling Layer-0 surface; built-in encoders, receivers, multiview)
-- [`wave-foundation`](https://github.com/wave-av/wave-foundation) (private)
-  — chassis the foundation gate mirrors
 - [`vmix-wave-bridge`](https://github.com/wave-av/vmix-wave-bridge) — sibling
-  plugin for vMix (task [#164][t164])
+  plugin for vMix
 
 ## Security
 
@@ -98,11 +96,8 @@ Open a private GitHub Security Advisory at
 <https://github.com/wave-av/obs-wave-plugin/security/advisories/new>. Do
 NOT open a public issue.
 
-[plane]: https://github.com/wave-av/wave-foundation (private)
+[plane]: https://github.com/wave-av/wave-foundation-public/blob/main/frameworks/protocol-plane/README.md
 [tpl]: https://github.com/obsproject/obs-plugintemplate/wiki
-[t163]: https://github.com/wave-av/wave-foundation/issues/163
-[t164]: https://github.com/wave-av/wave-foundation/issues/164
-[on-prem]: https://github.com/wave-av/wave-foundation (private — plans/wave-on-prem-layer)
 
 ---
 
